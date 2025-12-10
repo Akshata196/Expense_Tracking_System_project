@@ -1,6 +1,16 @@
 # Expense Management System
 
-This project is an expense management system that consists of a Streamlit frontend application and a FastAPI backend server.
+A simple full-stack application to manage daily expenses using a **Streamlit frontend**, **FastAPI backend**, and **MySQL database**.  
+This system allows users to add, update, delete, and analyze expenses easily.
+
+## 🚀 Features
+
+- Add, update, and delete expenses  
+- View expenses by date  
+- Category-wise and monthly analytics  
+- FastAPI-based REST API  
+- Clean and interactive Streamlit interface  
+- MySQL database integration  
 
 
 ## Project Structure
@@ -31,3 +41,17 @@ This project is an expense management system that consists of a Streamlit fronte
    ```commandline
     streamlit run frontend/app.py
    ```
+
+   ## 📌 Tasks Completed
+
+1. CRUD operations in Python (db_helper.py)  
+2. Expense management API endpoint development  
+3. Analytics API development (category & monthly)  
+4. Analytics UI development in Streamlit
+
+## Screenshots
+<img width="700" height="967" alt="Screenshot 2025-12-10 141340" src="https://github.com/user-attachments/assets/e2f5fd19-4cf8-436e-ab19-b2c413219b5c" />
+<img width="700" height="967" alt="Screenshot 2025-12-10 141658" src="https://github.com/user-attachments/assets/677b31a8-e6a5-47f8-b83c-d9428ca88301" />
+<img width="700" height="973" alt="Screenshot 2025-12-10 141921" src="https://github.com/user-attachments/assets/1e2cc9ea-18aa-4ed9-922a-586f4edbc4ba" />
+
+
