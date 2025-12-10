@@ -1,0 +1,189 @@
+2025-11-22 18:29:24,044 - db_helper - INFO - insert_expense called with date: 2024-08-25, amount: 40, category: Food, notes: Eat tasty samosa
+2025-11-22 18:29:38,895 - db_helper - INFO - insert_expense called with date: 2024-08-25, amount: 40, category: Food, notes: Eat tasty samosa
+2025-11-22 18:32:13,218 - db_helper - INFO - insert_expense called with date: 2024-08-25, amount: 40, category: Food, notes: Eat tasty samosa
+2025-11-22 18:53:31,974 - db_helper - INFO - delete_expenses_for_date called with 2024-08-25
+2025-12-06 10:09:04,417 - db_helper - INFO - fetch_expenses_for_date called with 2024-08-01
+2025-12-06 10:17:47,766 - db_helper - INFO - fetch_expenses_for_date called with 2024-08-01
+2025-12-06 10:21:24,656 - db_helper - INFO - fetch_expenses_for_date called with 2024-08-01
+2025-12-06 10:22:08,200 - db_helper - INFO - fetch_expenses_for_date called with 2024-08-01
+2025-12-06 10:22:56,295 - db_helper - INFO - fetch_expenses_for_date called with 2024-08-01
+2025-12-06 10:35:40,451 - db_helper - INFO - fetch_expenses_for_date called with 2024-08-01
+2025-12-06 11:14:34,594 - db_helper - INFO - fetch_expenses_for_date called with 2024-08-01
+2025-12-06 11:16:48,248 - db_helper - INFO - delete_expenses_for_date called with 2024-08-01
+2025-12-06 11:16:48,887 - db_helper - INFO - insert_expense called with date: 2024-08-01, amount: 40000.0, category: Shopping, notes: Bought Dress
+2025-12-06 11:16:49,543 - db_helper - INFO - insert_expense called with date: 2024-08-01, amount: 500.0, category: Food, notes: Dinner in Hotel
+2025-12-06 11:40:38,470 - db_helper - INFO - fetch_expenses_for_date called with 2024-09-30
+2025-12-06 11:40:38,613 - db_helper - INFO - fetch_expense_summary called with start: 2024-08-01 end: 2024-08-05
+2025-12-06 12:04:09,182 - db_helper - INFO - fetch_expenses_for_date called with 2024-08-01
+2025-12-06 12:05:25,264 - db_helper - INFO - delete_expenses_for_date called with 2024-08-01
+2025-12-06 12:05:25,875 - db_helper - INFO - insert_expense called with date: 2024-08-01, amount: 40000.0, category: Shopping, notes: Bought Merdcedies Car
+2025-12-06 12:08:29,433 - db_helper - INFO - fetch_expenses_for_date called with 2024-08-01
+2025-12-06 12:08:42,873 - db_helper - INFO - fetch_expenses_for_date called with 2024-08-01
+2025-12-06 12:37:54,223 - db_helper - INFO - fetch_expenses_for_date called with 2024-08-01
+2025-12-06 17:43:33,074 - db_helper - INFO - fetch_expenses_for_date called with 2024-08-01
+2025-12-06 17:43:36,356 - db_helper - INFO - fetch_expenses_for_date called with 2024-08-15
+2025-12-06 17:43:45,733 - db_helper - INFO - fetch_expenses_for_date called with 2024-08-10
+2025-12-06 17:44:03,953 - db_helper - INFO - fetch_expenses_for_date called with 2024-08-01
+2025-12-06 17:44:18,642 - db_helper - INFO - fetch_expenses_for_date called with 2025-08-15
+2025-12-06 17:44:23,526 - db_helper - INFO - fetch_expenses_for_date called with 2025-08-19
+2025-12-06 17:45:07,802 - db_helper - INFO - fetch_expenses_for_date called with 2024-08-02
+2025-12-06 18:10:59,507 - db_helper - INFO - fetch_expenses_for_date called with 2024-08-01
+2025-12-06 18:13:02,306 - db_helper - INFO - fetch_expenses_for_date called with 2024-08-01
+2025-12-06 18:13:05,629 - db_helper - INFO - fetch_expenses_for_date called with 2024-08-09
+2025-12-06 18:17:43,031 - db_helper - INFO - fetch_expenses_for_date called with 2024-08-01
+2025-12-06 18:17:46,439 - db_helper - INFO - fetch_expenses_for_date called with 2024-08-08
+2025-12-06 18:29:28,894 - db_helper - INFO - fetch_expenses_for_date called with 2024-08-01
+2025-12-06 18:29:32,408 - db_helper - INFO - fetch_expenses_for_date called with 2024-08-08
+2025-12-06 18:29:50,600 - db_helper - INFO - fetch_expenses_for_date called with 2024-08-08
+2025-12-06 18:30:45,847 - db_helper - INFO - fetch_expenses_for_date called with 2024-08-08
+2025-12-06 18:30:57,766 - db_helper - INFO - fetch_expenses_for_date called with 2024-08-08
+2025-12-06 18:31:06,873 - db_helper - INFO - fetch_expenses_for_date called with 2024-08-01
+2025-12-06 18:31:16,202 - db_helper - INFO - fetch_expenses_for_date called with 2024-08-10
+2025-12-06 18:31:22,630 - db_helper - INFO - fetch_expenses_for_date called with 2024-08-31
+2025-12-06 18:32:53,773 - db_helper - INFO - fetch_expenses_for_date called with 2024-08-31
+2025-12-06 18:32:56,006 - db_helper - INFO - delete_expenses_for_date called with 2024-08-31
+2025-12-06 18:32:56,117 - db_helper - INFO - insert_expense called with date: 2024-08-31, amount: 500.0, category: Entertainment, notes: movie
+2025-12-06 18:32:56,243 - db_helper - INFO - insert_expense called with date: 2024-08-31, amount: 40.0, category: Food, notes: Panipuri
+2025-12-06 18:33:51,528 - db_helper - INFO - fetch_expenses_for_date called with 2024-08-31
+2025-12-06 18:33:53,717 - db_helper - INFO - delete_expenses_for_date called with 2024-08-31
+2025-12-06 18:33:53,851 - db_helper - INFO - insert_expense called with date: 2024-08-31, amount: 500.0, category: Entertainment, notes: movie
+2025-12-06 18:33:53,949 - db_helper - INFO - insert_expense called with date: 2024-08-31, amount: 40.0, category: Food, notes: Panipuri
+2025-12-06 18:33:54,049 - db_helper - INFO - insert_expense called with date: 2024-08-31, amount: 30000.0, category: Rent, notes: Hostel
+2025-12-06 18:34:07,800 - db_helper - INFO - fetch_expenses_for_date called with 2024-08-31
+2025-12-06 18:39:39,105 - db_helper - INFO - fetch_expenses_for_date called with 2024-08-31
+2025-12-06 18:39:41,302 - db_helper - INFO - delete_expenses_for_date called with 2024-08-31
+2025-12-06 18:39:41,444 - db_helper - INFO - insert_expense called with date: 2024-08-31, amount: 500.0, category: Entertainment, notes: movie
+2025-12-06 18:39:41,532 - db_helper - INFO - insert_expense called with date: 2024-08-31, amount: 40.0, category: Food, notes: Panipuri
+2025-12-06 18:39:41,621 - db_helper - INFO - insert_expense called with date: 2024-08-31, amount: 30000.0, category: Rent, notes: Hostel
+2025-12-06 18:39:46,695 - db_helper - INFO - fetch_expenses_for_date called with 2024-08-23
+2025-12-06 18:40:01,274 - db_helper - INFO - fetch_expenses_for_date called with 2024-07-03
+2025-12-06 18:40:31,461 - db_helper - INFO - fetch_expenses_for_date called with 2024-07-03
+2025-12-06 18:40:45,096 - db_helper - INFO - fetch_expenses_for_date called with 2024-07-03
+2025-12-06 18:40:49,607 - db_helper - INFO - fetch_expenses_for_date called with 2024-07-03
+2025-12-06 18:40:56,466 - db_helper - INFO - fetch_expenses_for_date called with 2024-07-03
+2025-12-06 18:40:57,425 - db_helper - INFO - fetch_expenses_for_date called with 2024-07-03
+2025-12-06 18:41:01,088 - db_helper - INFO - fetch_expenses_for_date called with 2024-07-03
+2025-12-06 18:41:12,054 - db_helper - INFO - fetch_expenses_for_date called with 2024-07-03
+2025-12-06 18:41:13,079 - db_helper - INFO - fetch_expenses_for_date called with 2024-07-03
+2025-12-06 18:41:21,174 - db_helper - INFO - fetch_expenses_for_date called with 2024-07-03
+2025-12-06 18:41:24,839 - db_helper - INFO - fetch_expenses_for_date called with 2024-07-03
+2025-12-06 18:41:28,337 - db_helper - INFO - fetch_expenses_for_date called with 2024-07-03
+2025-12-06 18:43:14,548 - db_helper - INFO - fetch_expenses_for_date called with 2024-07-18
+2025-12-06 18:48:19,717 - db_helper - INFO - fetch_expenses_for_date called with 2024-08-01
+2025-12-06 18:49:58,834 - db_helper - INFO - fetch_expenses_for_date called with 2024-08-01
+2025-12-06 18:50:07,606 - db_helper - INFO - fetch_expenses_for_date called with 2024-08-01
+2025-12-06 18:50:09,261 - db_helper - INFO - fetch_expenses_for_date called with 2024-08-09
+2025-12-06 18:50:42,789 - db_helper - INFO - fetch_expenses_for_date called with 2024-08-01
+2025-12-06 18:50:44,739 - db_helper - INFO - fetch_expenses_for_date called with 2024-08-02
+2025-12-06 18:52:32,906 - db_helper - INFO - fetch_expenses_for_date called with 2024-08-02
+2025-12-06 18:52:35,118 - db_helper - INFO - delete_expenses_for_date called with 2024-08-02
+2025-12-06 18:52:35,217 - db_helper - INFO - insert_expense called with date: 2024-08-02, amount: 50.0, category: Entertainment, notes: Movie tickets
+2025-12-06 18:52:35,320 - db_helper - INFO - insert_expense called with date: 2024-08-02, amount: 150.0, category: Shopping, notes: New shoes
+2025-12-06 18:52:35,416 - db_helper - INFO - insert_expense called with date: 2024-08-02, amount: 400.0, category: Food, notes: Groceries for the week
+2025-12-06 18:52:35,505 - db_helper - INFO - insert_expense called with date: 2024-08-02, amount: 80.0, category: Entertainment, notes: Concert tickets
+2025-12-06 18:52:35,607 - db_helper - INFO - insert_expense called with date: 2024-08-02, amount: 100.0, category: Shopping, notes: Clothes
+2025-12-06 18:53:43,554 - db_helper - INFO - fetch_expenses_for_date called with 2024-08-02
+2025-12-06 18:53:45,748 - db_helper - INFO - delete_expenses_for_date called with 2024-08-02
+2025-12-06 18:53:45,894 - db_helper - INFO - insert_expense called with date: 2024-08-02, amount: 50.0, category: Entertainment, notes: Movie tickets
+2025-12-06 18:53:45,996 - db_helper - INFO - insert_expense called with date: 2024-08-02, amount: 150.0, category: Shopping, notes: New shoes
+2025-12-06 18:53:46,112 - db_helper - INFO - insert_expense called with date: 2024-08-02, amount: 400.0, category: Food, notes: Groceries for the week
+2025-12-06 18:53:46,212 - db_helper - INFO - insert_expense called with date: 2024-08-02, amount: 100.0, category: Shopping, notes: Clothes
+2025-12-06 18:53:55,874 - db_helper - INFO - fetch_expenses_for_date called with 2024-08-23
+2025-12-06 18:54:04,898 - db_helper - INFO - fetch_expenses_for_date called with 2024-05-16
+2025-12-06 18:54:22,917 - db_helper - INFO - fetch_expenses_for_date called with 2024-05-17
+2025-12-06 18:54:39,752 - db_helper - INFO - fetch_expenses_for_date called with 2024-05-17
+2025-12-06 19:13:20,426 - db_helper - INFO - fetch_expenses_for_date called with 2024-08-01
+2025-12-06 19:13:24,220 - db_helper - INFO - fetch_expenses_for_date called with 2024-08-15
+2025-12-08 00:03:14,292 - db_helper - INFO - fetch_expenses_for_date called with 2024-08-01
+2025-12-08 00:03:38,941 - db_helper - INFO - fetch_expenses_for_date called with 2024-08-01
+2025-12-08 00:03:42,032 - db_helper - INFO - delete_expenses_for_date called with 2024-08-01
+2025-12-08 00:03:43,018 - db_helper - INFO - insert_expense called with date: 2024-08-01, amount: 40000.0, category: Shopping, notes: Bought Merdcedies Car
+2025-12-08 00:03:43,950 - db_helper - INFO - insert_expense called with date: 2024-08-01, amount: 500.0, category: Food, notes: Biryani
+2025-12-08 00:03:52,534 - db_helper - INFO - fetch_expenses_for_date called with 2025-12-06
+2025-12-08 00:04:37,396 - db_helper - INFO - fetch_expenses_for_date called with 2025-12-06
+2025-12-08 00:04:40,363 - db_helper - INFO - delete_expenses_for_date called with 2025-12-06
+2025-12-08 00:04:41,284 - db_helper - INFO - insert_expense called with date: 2025-12-06, amount: 500.0, category: Food, notes: Biryani
+2025-12-08 00:04:43,962 - db_helper - INFO - fetch_expenses_for_date called with 2025-12-12
+2025-12-08 00:04:51,396 - db_helper - INFO - fetch_expenses_for_date called with 2025-12-07
+2025-12-08 00:05:01,326 - db_helper - INFO - fetch_expenses_for_date called with 2025-12-07
+2025-12-08 00:13:22,268 - db_helper - INFO - fetch_expenses_for_date called with 2025-12-07
+2025-12-08 00:13:25,290 - db_helper - INFO - delete_expenses_for_date called with 2025-12-07
+2025-12-08 00:13:26,260 - db_helper - INFO - insert_expense called with date: 2025-12-07, amount: 500.0, category: Food, notes: Biryani
+2025-12-08 00:13:55,780 - db_helper - INFO - fetch_expenses_for_date called with 2025-12-07
+2025-12-08 00:13:58,788 - db_helper - INFO - delete_expenses_for_date called with 2025-12-07
+2025-12-08 00:13:59,780 - db_helper - INFO - insert_expense called with date: 2025-12-07, amount: 500.0, category: Food, notes: Biryani
+2025-12-08 00:14:00,690 - db_helper - INFO - insert_expense called with date: 2025-12-07, amount: 30.0, category: Shopping, notes: panipuri
+2025-12-08 00:14:10,803 - db_helper - INFO - fetch_expenses_for_date called with 2025-12-06
+2025-12-08 00:14:29,868 - db_helper - INFO - fetch_expenses_for_date called with 2025-12-04
+2025-12-08 06:44:08,055 - db_helper - INFO - fetch_expenses_for_date called with 2024-08-01
+2025-12-08 06:44:12,481 - db_helper - INFO - fetch_expenses_for_date called with 2024-08-08
+2025-12-08 06:45:59,067 - db_helper - INFO - fetch_expenses_for_date called with 2024-08-08
+2025-12-08 06:48:49,609 - db_helper - INFO - fetch_expenses_for_date called with 2024-08-08
+2025-12-08 06:53:31,710 - db_helper - INFO - fetch_expenses_for_date called with 2024-08-08
+2025-12-08 06:54:51,177 - db_helper - INFO - fetch_expenses_for_date called with 2024-08-08
+2025-12-08 06:54:54,228 - db_helper - INFO - delete_expenses_for_date called with 2024-08-08
+2025-12-08 06:54:55,163 - db_helper - INFO - insert_expense called with date: 2024-08-08, amount: 6.0, category: Shopping, notes: 
+2025-12-08 06:55:07,196 - db_helper - INFO - fetch_expenses_for_date called with 2024-08-01
+2025-12-08 06:55:21,486 - db_helper - INFO - fetch_expenses_for_date called with 2025-12-07
+2025-12-08 07:01:19,339 - db_helper - INFO - fetch_expenses_for_date called with 2025-12-07
+2025-12-08 07:03:24,059 - db_helper - INFO - fetch_expenses_for_date called with 2025-12-07
+2025-12-08 07:04:28,681 - db_helper - INFO - fetch_expenses_for_date called with 2024-08-24
+2025-12-08 07:04:39,392 - db_helper - INFO - fetch_expenses_for_date called with 2024-08-01
+2025-12-08 07:11:10,162 - db_helper - INFO - fetch_expenses_for_date called with 2024-08-01
+2025-12-08 07:12:03,878 - db_helper - INFO - fetch_expenses_for_date called with 2024-08-01
+2025-12-08 07:28:10,544 - db_helper - INFO - fetch_expenses_for_date called with 2024-08-01
+2025-12-08 07:28:18,647 - db_helper - INFO - fetch_expenses_for_date called with 2024-08-01
+2025-12-08 07:46:55,592 - db_helper - INFO - fetch_expenses_for_date called with 2024-08-01
+2025-12-08 08:19:36,033 - db_helper - INFO - insert_expense called with date: 2025-12-07, amount: 40000.0, category: Shopping, notes: Bought Merdcedies Car
+2025-12-08 08:19:36,562 - db_helper - INFO - insert_expense called with date: 2025-12-07, amount: 500.0, category: Food, notes: Biryani
+2025-12-08 08:22:19,637 - db_helper - INFO - insert_expense called with date: 2024-08-01, amount: 40000.0, category: Shopping, notes: Bought Merdcedies Car
+2025-12-08 08:22:38,173 - db_helper - INFO - insert_expense called with date: 2024-08-01, amount: 40000.0, category: Shopping, notes: Bought Merdcedies plane
+2025-12-08 09:04:01,901 - db_helper - INFO - insert_expense called with date: 2025-12-08, amount: 3710.0, category: Shopping, notes: Mess
+2025-12-08 09:04:02,431 - db_helper - INFO - insert_expense called with date: 2025-12-08, amount: 50.0, category: Food, notes: Train
+2025-12-08 09:09:15,388 - db_helper - INFO - insert_expense called with date: 2025-08-22, amount: 3710.0, category: Other, notes: Holiday
+2025-12-08 09:09:15,897 - db_helper - INFO - insert_expense called with date: 2025-08-22, amount: 200.0, category: Entertainment, notes: Movie
+2025-12-08 09:46:38,850 - db_helper - INFO - insert_expense called with date: 2025-12-08, amount: 3710.0, category: Shopping, notes: Mess
+2025-12-08 09:46:39,767 - db_helper - INFO - insert_expense called with date: 2025-12-08, amount: 50.0, category: Food, notes: Train
+2025-12-08 09:46:40,692 - db_helper - INFO - insert_expense called with date: 2025-12-08, amount: 100.0, category: Other, notes: Warden
+2025-12-08 09:47:01,359 - db_helper - INFO - insert_expense called with date: 2025-12-08, amount: 3710.0, category: Shopping, notes: Mess
+2025-12-08 09:47:02,230 - db_helper - INFO - insert_expense called with date: 2025-12-08, amount: 50.0, category: Food, notes: Train
+2025-12-08 09:47:03,109 - db_helper - INFO - insert_expense called with date: 2025-12-08, amount: 100.0, category: Other, notes: Warden
+2025-12-08 10:20:39,448 - db_helper - INFO - fetch_expense_summary called with start: 2024-08-01 end: 2024-08-05
+2025-12-08 10:22:38,559 - db_helper - INFO - fetch_expense_summary called with start: 2024-08-01 end: 2024-08-05
+2025-12-08 10:22:54,107 - db_helper - INFO - fetch_expense_summary called with start: 2024-08-01 end: 2024-08-05
+2025-12-08 18:41:56,044 - db_helper - INFO - fetch_expense_summary called with start: 2024-08-01 end: 2024-08-05
+2025-12-08 18:51:08,935 - db_helper - INFO - fetch_expense_summary called with start: 2024-08-01 end: 2024-08-05
+2025-12-08 19:03:29,543 - db_helper - INFO - fetch_expense_summary called with start: 2024-08-01 end: 2024-08-05
+2025-12-08 19:07:44,821 - db_helper - INFO - fetch_expense_summary called with start: 2024-08-01 end: 2024-08-05
+2025-12-08 19:22:00,168 - db_helper - INFO - fetch_expense_summary called with start: 2024-08-01 end: 2024-08-05
+2025-12-08 19:22:36,289 - db_helper - INFO - fetch_expense_summary called with start: 2024-08-01 end: 2024-08-05
+2025-12-08 19:23:13,856 - db_helper - INFO - fetch_expense_summary called with start: 2024-08-01 end: 2024-08-05
+2025-12-08 19:23:36,277 - db_helper - INFO - fetch_expense_summary called with start: 2024-08-01 end: 2024-08-31
+2025-12-08 23:27:48,555 - db_helper - INFO - fetch_expense_summary called with start: 2024-08-01 end: 2024-08-31
+2025-12-08 23:35:09,791 - db_helper - INFO - fetch_expense_summary called with start: 2024-08-01 end: 2024-08-31
+2025-12-09 01:57:51,145 - db_helper - INFO - fetch_expense_summary called with start: 2024-08-01 end: 2024-08-05
+2025-12-09 01:57:55,676 - db_helper - INFO - fetch_expense_summary called with start: 2024-08-01 end: 2024-08-05
+2025-12-09 01:58:28,498 - db_helper - INFO - fetch_expense_summary called with start: 2024-08-01 end: 2024-08-05
+2025-12-09 01:58:55,940 - db_helper - INFO - fetch_expense_summary called with start: 2024-06-01 end: 2024-08-23
+2025-12-09 02:24:41,989 - db_helper - INFO - fetch_expense_summary_by_months
+2025-12-09 02:26:54,518 - db_helper - INFO - fetch_expense_summary_by_months
+2025-12-09 02:27:00,198 - db_helper - INFO - fetch_expense_summary_by_months
+2025-12-09 02:28:03,123 - db_helper - INFO - fetch_expense_summary_by_months
+2025-12-09 02:28:07,585 - db_helper - INFO - fetch_expense_summary_by_months
+2025-12-09 02:28:28,951 - db_helper - INFO - fetch_expense_summary called with start: 2024-06-01 end: 2024-08-23
+2025-12-09 02:29:54,827 - db_helper - INFO - insert_expense called with date: 2025-12-09, amount: 3444.0, category: Rent, notes: mess
+2025-12-09 02:30:50,405 - db_helper - INFO - fetch_expense_summary called with start: 2025-06-01 end: 2025-12-31
+2025-12-09 02:31:10,723 - db_helper - INFO - fetch_expense_summary_by_months
+2025-12-09 02:34:15,067 - db_helper - INFO - fetch_expense_summary_by_months
+2025-12-10 14:08:13,313 - db_helper - INFO - fetch_expense_summary_by_months
+2025-12-10 14:12:46,466 - db_helper - INFO - insert_expense called with date: 2025-12-08, amount: 3000.0, category: Shopping, notes: Dress
+2025-12-10 14:12:46,971 - db_helper - INFO - insert_expense called with date: 2025-12-08, amount: 500.0, category: Food, notes: Pizza
+2025-12-10 14:12:47,463 - db_helper - INFO - insert_expense called with date: 2025-12-08, amount: 7000.0, category: Rent, notes: Room rent
+2025-12-10 14:12:47,968 - db_helper - INFO - insert_expense called with date: 2025-12-08, amount: 300.0, category: Entertainment, notes: Movie
+2025-12-10 14:14:39,565 - db_helper - INFO - fetch_expense_summary called with start: 2024-08-01 end: 2024-08-05
+2025-12-10 14:16:06,337 - db_helper - INFO - fetch_expense_summary called with start: 2025-11-01 end: 2025-12-31
+2025-12-10 14:16:26,352 - db_helper - INFO - fetch_expense_summary called with start: 2025-08-01 end: 2025-12-31
+2025-12-10 14:17:13,998 - db_helper - INFO - fetch_expense_summary_by_months
+2025-12-10 14:17:29,862 - db_helper - INFO - fetch_expense_summary_by_months
+2025-12-10 14:17:49,910 - db_helper - INFO - fetch_expense_summary_by_months
+2025-12-10 14:18:48,773 - db_helper - INFO - fetch_expense_summary_by_months
