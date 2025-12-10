@@ -13,7 +13,7 @@ This system allows users to add, update, delete, and analyze expenses easily.
 - MySQL database integration  
 
 
-## Project Structure
+## 📁Project Structure
 
 - **frontend/**: Contains the Streamlit application code.
 - **backend/**: Contains the FastAPI backend server code.
@@ -22,7 +22,7 @@ This system allows users to add, update, delete, and analyze expenses easily.
 - **README.md**: Provides an overview and instructions for the project.
 
 
-## Setup Instructions
+## ⚙️Setup Instructions
 
 1. **Clone the repository**:
    ```bash
@@ -49,7 +49,7 @@ This system allows users to add, update, delete, and analyze expenses easily.
 3. Analytics API development (category & monthly)  
 4. Analytics UI development in Streamlit
 
-## Screenshots
+## 🚀 Screenshots
 <img width="700" height="967" alt="Screenshot 2025-12-10 141340" src="https://github.com/user-attachments/assets/e2f5fd19-4cf8-436e-ab19-b2c413219b5c" />
 <img width="700" height="967" alt="Screenshot 2025-12-10 141658" src="https://github.com/user-attachments/assets/677b31a8-e6a5-47f8-b83c-d9428ca88301" />
 <img width="700" height="973" alt="Screenshot 2025-12-10 141921" src="https://github.com/user-attachments/assets/1e2cc9ea-18aa-4ed9-922a-586f4edbc4ba" />
